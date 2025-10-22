@@ -23,7 +23,7 @@
 .header .right{
   width: 50%;
   height: 100%;
-  background-color: #d7dadb;
+  background-color: #11224E;
   position: absolute;
   right: 0;
    display: flex;               /* فِلِکس فعال */
@@ -40,11 +40,12 @@
   height: auto; 
   width: 100%;
   object-fit: contain; 
+  color: aliceblue;
 }
 .header .right .menu{
   width: 70%;
   height: 100%;
-  background-color: #d7dadb;
+  background-color: #11224E;
   padding-top: 15px;
 }
 .header .right .menu ul{
@@ -52,6 +53,7 @@ list-style-type: none;
   display: flex;
   justify-content: flex-start;
   gap: 20px;
+   color: #EEEEEE;
 
 }
 .header .right .menu li{
@@ -63,12 +65,12 @@ list-style-type: none;
 
 }
 .header .right .menu li:hover{
- border-right: 3px solid #02ae60; /* رنگ و ضخامت بورد */
+ border-right: 3px solid #fc6016; /* رنگ و ضخامت بورد */
   border-radius: 10px;
   padding: 10px 13px;
-  background-color: #02ae60; /* رنگ پس‌زمینه داخل بورد */
+  background-color: #fc6016; /* رنگ پس‌زمینه داخل بورد */
   transition: all 0.3s ease;
-  color: black;
+  color: #EEEEEE;
 
             /* عرض بورد نسبت به کانتینر والد */
   margin: 0 8px;        /* برای وسط‌چین کردنش */
@@ -76,7 +78,7 @@ list-style-type: none;
 }
 .header .right .menu i{
   margin-left: 10px;
-  color: #02ae60;
+  color: #fc6016;
 }
 
 .header .right .menu i:hover{
@@ -87,7 +89,7 @@ list-style-type: none;
 .header .left{
   width: 50%;
   height: 100%;
-  background-color: #d7dadb;
+  background-color: #11224E;
   position: absolute;
   left: 0;
    display: flex;               /* فِلِکس فعال */
@@ -98,7 +100,7 @@ list-style-type: none;
 .header .left .contact-me{
   width: 30%;
   height: 100%;
-  background-color: #d7dadb;
+  background-color: #11224E;
   padding-top: 20px;
 text-align: center;
 }
@@ -112,7 +114,7 @@ text-align: center;
   padding: 7px 10px;
   font-weight: bold;
   cursor: pointer;   
-  color: #000; /* رنگ متن مشکی در حالت عادی */
+  color: #EEEEEE; /* رنگ متن مشکی در حالت عادی */
   margin-top: 0;              /* حذف برای وسط‌چین بهتر */
   display: flex;              /* آیکون و متن وسط هم قرار بگیرن */
   align-items: center;   
@@ -121,7 +123,7 @@ text-align: center;
 }
 .header .left .contact-me li:hover {
   /* متن سبز بشه */
-  background-color: #c4c8ca; /* بک‌گراند کمی تیره‌تر */
+  background-color: #11224E; /* بک‌گراند کمی تیره‌تر */
   transform: translateX(5px); /* کمی حرکت نرم به سمت راست */
 }
 .header .left .contact-me i{
@@ -129,15 +131,15 @@ text-align: center;
 }
 
 .header .left .contact-me li:hover i {
-  color: #000; /* آیکون مشکی بشه *//* رنگ آیکون تیره‌تر بشه */
+  color: #EEEEEE; /* آیکون مشکی بشه *//* رنگ آیکون تیره‌تر بشه */
 }
 .header .left .contact-me .color-icon{
-   color: #02ae60;
+   color: #fc6016;
 }
 
 header .left .contact-me li:hover span,
 .header .left .contact-me li:hover {
-    color: #008f50;
+    color: #fc6016;
 }
 .header .left .Shopping-cart{
 width: 10%;
@@ -146,11 +148,12 @@ justify-content: space-between; /* فاصله بین آیتم‌ها */
 align-items: center;            /* عمودی وسط‌چین */
 padding: 30px 20px; 
 left: 0;
+color: #fc6016
 }
 .search{
   width: 60%;
   height: 100%;
-  background-color: #d7dadb;
+  background-color: #11224E;
   display: flex;
   padding-top: 15px 0 ;
   justify-content: right; /* وسط‌چین افقی محتوا */
@@ -163,12 +166,12 @@ left: 0;
   display: flex;
   align-items: center;
   gap: 4px; /* فاصله بین آیکون و متن */  
-   border-right: 3px solid #02ae60; /* رنگ و ضخامت بورد */
+   border-right: 3px solid #fc6016; /* رنگ و ضخامت بورد */
   border-radius: 8px 8px 8px 8px;
   padding: 10px 30px;
   background-color: white; /* رنگ پس‌زمینه داخل بورد */
   transition: all 0.3s ease;
-  color: #02ae60;
+  color: #fc6016;
   font-size: 20px;
    width: 70%;            /* عرض بورد نسبت به کانتینر والد */
   margin: 0 10px;        /* برای وسط‌چین کردنش */
@@ -184,10 +187,10 @@ color: black;
 }
 .search .icon-search{
   width: 10%;
-   display: flex;
+  display: flex;
  justify-content: center;
   align-items: center;
-    justify-content: center; /* وسط‌چین افقی محتوا */
-    padding-right: 30px;
-    padding-top: 30px;
+  justify-content: center; /* وسط‌چین افقی محتوا */
+  padding-right: 30px;
+  color: #fc6016;
 }

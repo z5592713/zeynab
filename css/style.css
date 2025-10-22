@@ -1,0 +1,189 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: "shabnam-light-FD";
+  src: url("../font/shabnam-fa-num/Shabnam-Light-FD.woff") format("woff"),
+    url("../font/shabnam-fa-num/Shabnam-Light-FD.ttf") format("truetype");
+}
+@font-face {
+  font-family: "fa-brands-400";
+  src: url("../font/font-awesome/fa-brands-400.woff") format("woff"),
+    url("../font/font-awesome/fa-brands-400.woff2") format("woff");
+}
+@font-face {
+  font-family: "fa-solid-900";
+  src: url("../font/font-awesome/fa-solid-900.woff") format("woff");
+}
+
+body {
+  font-family: "shabnam-light-FD", shabnam, sans-serif;
+  
+}
+
+.banner{
+  height: 700px;
+  background-image: url(../images/gradient-illuminated-neon-gaming-desk-setup-with-keyboard.jpg);
+  background-size: cover;
+  padding-top: 50px;
+  background-color: #e2c9c9;
+  background-blend-mode: multiply ;
+  margin-top: 50px;
+  color: rgb(221, 218, 218);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* نمایش محتوا در سمت راست */
+}
+.banner .title {
+  font-size: 60px;
+  font-family: "shabnam-light-FD", shabnam, sans-serif;
+  margin-top: 90px;
+  padding-right: 50px;
+  text-align: right; /* متن به راست */
+}
+.banner h1 span {
+  font-size: 100px;
+  margin-right: 200px;
+  
+  color: rgb(247, 25, 9);
+}
+.banner .title .button{
+  background-color: #c22e2e;
+  width: 140px;
+  height: 50px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* متن وسط قرار بگیره */
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;    /* فاصله از بالا */
+  margin-right: 500px;  /* فاصله از راست */
+}
+.banner .title .button h1{
+font-size: 18px;
+text-align: center;
+}
+.header .desc{
+  width: 450px;
+  color: rgb(221, 218, 218);
+  margin: auto;
+  height: 50px;
+  background-color: rgba(0, 0, 0, 0.5);
+  line-height: 45px;
+  border-radius: 20px;
+  border: 1px solid white;
+  margin-top: 30px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 20px;
+}
+.about {
+  height: 700px;
+  background-image: url("../images/view-neon-illuminated-gaming-desk-setup-with-keyboard.jpg");
+  background-size: cover;
+  padding-top: 50px;
+  background-color: #4f4f4f;
+  background-blend-mode: multiply;
+  margin-top: 60px;
+  color: rgb(221, 218, 218);
+}
+.about .circle {
+  width: 600px;
+  height: 600px;
+  background-color: rgba(135, 135, 135, 0.3);
+  border: 5px solid #2b4b48;
+  border-radius: 50%;
+  margin: auto;
+  padding: 100px 120px;
+  text-align: center;
+  color: white;
+}
+.about .circle h2 {
+  font-size: 35px;
+}
+.about .circle p {
+  margin-top: 40px;
+  text-align: justify;
+}
+.members {
+  text-align: center;
+  padding: 50px 30px;
+}
+.members .member-list {
+  list-style-type: none;
+  margin-top: 25px;
+}
+.members .member-item {
+  width: 350px;
+  display: inline-block;
+  margin: 10px;
+  box-shadow: 0 0 15px #bbbbbb;
+    border-radius: 10px;    /* بوردر گرد روی کل آیتم */
+  overflow: hidden;       /* تا تصویر از قاب بیرون نزنه */
+  background: #fff;       /* پس‌زمینه سفید برای تمیزتر شدن */
+  vertical-align: top;
+}
+.members .member-pic {
+  width: 100%;
+  height: 300px;
+  background-repeat: no-repeat;
+  object-fit: cover;
+  display: block;
+}
+.members .member-name {
+  font-size: 22px;
+    margin: 10px 0 5px 0;
+ 
+}
+.members .member-bio {
+  padding: 15px 20px;
+  text-align: justify;
+  font-family: "Shabnam-Light-FD";
+  font-size: 14px;
+  color: #444;
+  line-height: 1.7;
+}
+.container{
+   width: 700px;
+  height: 500px;
+  background-color: #bfcccf;
+  margin: 100px 100px;
+ box-shadow: 0 0 48px rgb(40,40,40 );
+  border-radius: 10px 25px 10px 25px;
+  position: relative;
+}
+
+.card{
+width: 280px;
+height: 500px;
+background-color: #c5d2da;
+position: absolute;
+right: 30px;
+top: -30px;
+box-shadow: 0 0 48px rgb(40,40,40 );
+ border-radius: 10px 25px 10px 25px;
+ overflow: hidden;
+}
+.card p{
+  padding-right: 3px;
+  margin: 20px;
+  text-align: right;
+}
+.pic{
+  width: 100%;
+  
+
+}
+.bio{
+  width: 300px;
+  height: 300px;
+  position: absolute;
+  left: 40px;
+  text-align: justify;
+  margin-top: 30px;
+  font-size: 16px;
+}
+ 
